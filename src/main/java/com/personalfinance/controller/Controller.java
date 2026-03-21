@@ -1,5 +1,6 @@
 package com.personalfinance.controller;
 
+import com.personalfinance.dto.RegisterRequest;
 import com.personalfinance.dto.userCreation;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -11,8 +12,9 @@ import org.springframework.web.bind.annotation.*;
 public class Controller {
 
     @GetMapping("/getName")
-    public ResponseEntity<String> getName(){
-        return ResponseEntity.ok("prudhvi");
+    public ResponseEntity<String> getName( @Valid @RequestBody RegisterRequest registerRequest){
+    return new ResponseEntity<>("Pru",HttpStatus.OK);
+
     }
 
     @PostMapping("/userCreation")
