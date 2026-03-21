@@ -1,0 +1,135 @@
+# Personal Finance App — Backend API Reference
+
+## Overview
+
+| Module | Count |
+|---|---|
+| Auth & User Management | 6 |
+| Accounts | 5 |
+| Transactions | 6 |
+| Categories | 4 |
+| Budgets | 5 |
+| Goals / Savings | 5 |
+| Reports & Analytics | 4 |
+| Notifications & Alerts | 3 |
+| Recurring Transactions | 4 |
+| Settings | 2 |
+| **Total** | **44 APIs** |
+
+---
+
+## 🔐 1. Authentication & User Management — 6 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/auth/register` | Register new user |
+| POST | `/auth/login` | Login with credentials |
+| POST | `/auth/logout` | Logout current session |
+| POST | `/auth/refresh-token` | Refresh JWT token |
+| GET / PUT | `/user/profile` | Get or update user profile |
+| PUT | `/user/change-password` | Change password |
+
+---
+
+## 💰 2. Accounts (Bank / Wallet / Credit) — 5 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/accounts` | List all accounts |
+| POST | `/accounts` | Add new account |
+| GET | `/accounts/:id` | Get account by ID |
+| PUT | `/accounts/:id` | Update account |
+| DELETE | `/accounts/:id` | Delete account |
+
+---
+
+## 💸 3. Transactions — 6 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/transactions` | List transactions (filter by date, category, type) |
+| POST | `/transactions` | Add income / expense |
+| GET | `/transactions/:id` | Get transaction by ID |
+| PUT | `/transactions/:id` | Update transaction |
+| DELETE | `/transactions/:id` | Delete transaction |
+| GET | `/transactions/export` | Export as CSV / PDF |
+
+---
+
+## 🗂️ 4. Categories — 4 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/categories` | List all categories |
+| POST | `/categories` | Create category |
+| PUT | `/categories/:id` | Update category |
+| DELETE | `/categories/:id` | Delete category |
+
+---
+
+## 📊 5. Budgets — 5 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/budgets` | List all budgets |
+| POST | `/budgets` | Create budget |
+| GET | `/budgets/:id` | Get budget by ID |
+| PUT | `/budgets/:id` | Update budget |
+| DELETE | `/budgets/:id` | Delete budget |
+
+---
+
+## 🎯 6. Goals / Savings — 5 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/goals` | List all goals |
+| POST | `/goals` | Create goal |
+| GET | `/goals/:id` | Get goal by ID |
+| PUT | `/goals/:id` | Update goal |
+| DELETE | `/goals/:id` | Delete goal |
+
+---
+
+## 📈 7. Reports & Analytics — 4 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/reports/summary` | Monthly / weekly overview |
+| GET | `/reports/income-vs-expense` | Income vs expense comparison |
+| GET | `/reports/category-breakdown` | Spending by category |
+| GET | `/reports/net-worth` | Net worth calculation |
+
+---
+
+## 🔔 8. Notifications & Alerts — 3 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/notifications` | List all notifications |
+| PUT | `/notifications/:id/read` | Mark notification as read |
+| PUT | `/notifications/settings` | Update notification preferences |
+
+---
+
+## 🔁 9. Recurring Transactions — 4 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/recurring` | List recurring transactions |
+| POST | `/recurring` | Create recurring transaction |
+| PUT | `/recurring/:id` | Update recurring transaction |
+| DELETE | `/recurring/:id` | Delete recurring transaction |
+
+---
+
+## 📱 10. Settings — 2 APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/settings` | Get user settings |
+| PUT | `/settings` | Update settings (currency, theme, language) |
+
+---
+
+## ✅ Total: 44 APIs
